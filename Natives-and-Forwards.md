@@ -296,6 +296,18 @@ native bool Jailbreak_SetWarden(int client);
 native bool Jailbreak_ClearWarden();
 ```
 
+### `Jailbreak_IsClientWarden`
+
+```sourcepawn
+
+/**
+ * Checks if the given client is the current warden.
+ *
+ * @return					True if the client is warden, false otherwise.
+ */
+native bool Jailbreak_IsClientWarden(int client);
+```
+
 ### `Jailbreak_GetRoundType`
 
 ```
