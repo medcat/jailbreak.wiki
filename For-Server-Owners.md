@@ -21,7 +21,7 @@ there are a few things you need to keep in mind.
 3. I highly recommend using the `jailbreak_complete` package; this
    package includes many plugins that should be good for any jailbreak
    server.  You may disable and enable each as you wish.  However, if
-   you want a more customized setup, check out the Plugins for more
-   information.
+   you want a more customized setup, check out the [Plugins](Plugins) 
+   for more information.
 
 4. Check out the [ConVars and Server Commands](ConVars-and-Server-Commands).
