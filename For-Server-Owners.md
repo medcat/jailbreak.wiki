@@ -24,4 +24,4 @@ there are a few things you need to keep in mind.
    you want a more customized setup, check out the Plugins for more
    information.
 
-4. Check out the CVars and Admin Commands.
+4. Check out the [ConVars and Server Commands](ConVars-and-Server-Commands).
