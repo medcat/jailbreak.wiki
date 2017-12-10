@@ -83,7 +83,7 @@ forward Action OnJailbreakRoundEnd(JailbreakRoundType roundType);
 ```
 
 ### `OnJailbreakGiveFreeday`
- 
+
 ```sourcepawn
 /**
  * Called when a player is given a freeday.  If this returns anything but
@@ -212,7 +212,7 @@ native void Jailbreak_GiveFreeday(int client);
 
 ### `Jailbreak_RemoveFreeday`
 
-```
+```sourcepawn
 /**
  * Attempts to remove a freeday from the specified client.  This can be blocked
  * by any `OnJailbreakRemoveFreeday` forward.

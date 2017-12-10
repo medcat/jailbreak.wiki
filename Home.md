@@ -1,7 +1,8 @@
 # Jailbreak
 
-This wiki should provide more information with how to use and write plugins for Jailbreak!
-For information on Jailbreak, here is it taken directly from the README:
+This wiki should provide more information with how to use and write plugins for
+Jailbreak! For information on Jailbreak, here is it taken directly from the
+README:
 
 > This plugin implements the Jailbreak gamemode in Team Fortress 2.  That's it.
 > Jailbreak is a gamemode that diverges from the typical Team Fortress 2 gameplay
